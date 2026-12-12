@@ -150,13 +150,13 @@ To test against `gh`'s exact output instead, make a `GitHubCLI` with a `CommandR
 Add the package to your `Package.swift`:
 
 ```swift
-dependencies: [.package(url: "https://github.com/rexcosta/gh-wrapper", branch: "main")],
+dependencies: [.package(url: "https://github.com/rexcosta/gh-wrapper", from: "1.0.0")],
 targets: [
     .target(name: "YourTarget", dependencies: [.product(name: "GHWrapper", package: "gh-wrapper")]),
 ]
 ```
 
-The package has no tagged version yet, so this follows `main`. When a version is tagged, use `from: "<version>"` in place of `branch: "main"`.
+`from: "1.0.0"` takes the newest `1.x` version. To follow `main` instead, use `branch: "main"`.
 
 The `GitWrapper` product has the git client; it doesn't depend on `GHWrapper`. The `CommandRunning` product has the command runner alone (`CommandRunner` and `ProcessRunner`), without the GitHub parts. `ProcessRunner` starts each command without your app's terminal, unless you pass `usesTerminal: true`.
 
