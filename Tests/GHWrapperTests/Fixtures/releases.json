@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "tag_name": "2.0.0",
+    "name": "",
+    "draft": true,
+    "prerelease": true,
+    "html_url": "https://github.com/swiftlang/swift-subprocess/releases/tag/untagged-2a3f",
+    "created_at": "2026-12-10T09:00:00Z",
+    "published_at": null
+  },
+  {
+    "id": 473025589,
+    "tag_name": "1.0.3",
+    "name": "Subprocess 1.0.3",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/swiftlang/swift-subprocess/releases/tag/1.0.3",
+    "created_at": "2026-12-07T22:44:07Z",
+    "published_at": "2026-12-07T23:31:33Z"
+  },
+  {
+    "id": 414544892,
+    "tag_name": "1.0.2",
+    "name": "Subprocess 1.0.2",
+    "draft": false,
+    "prerelease": false,
+    "html_url": "https://github.com/swiftlang/swift-subprocess/releases/tag/1.0.2",
+    "created_at": "2026-10-15T23:49:48Z",
+    "published_at": "2026-10-16T04:41:38Z"
+  }
+]

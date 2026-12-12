@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "repository": {"id": 1296269, "name": "Hello-World", "full_name": "octocat/Hello-World", "owner": {"login": "octocat"}},
+    "subject": {"title": "Greetings", "url": "https://api.github.com/repos/octocat/Hello-World/issues/123", "latest_comment_url": "https://api.github.com/repos/octocat/Hello-World/issues/comments/123", "type": "Issue"},
+    "reason": "subscribed",
+    "unread": true,
+    "updated_at": "2026-11-07T22:01:45Z",
+    "last_read_at": null,
+    "url": "https://api.github.com/notifications/threads/1"
+  },
+  {
+    "id": "2",
+    "repository": {"id": 1296270, "name": "Spoon-Knife", "full_name": "octocat/Spoon-Knife", "owner": {"login": "octocat"}},
+    "subject": {"title": "CI failed on main", "url": null, "latest_comment_url": null, "type": "CheckSuite"},
+    "reason": "ci_activity",
+    "unread": false,
+    "updated_at": "2026-11-06T10:00:00Z",
+    "last_read_at": "2026-11-06T11:00:00Z",
+    "url": "https://api.github.com/notifications/threads/2"
+  }
+]

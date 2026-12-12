@@ -1,0 +1,14 @@
+{
+  "id": 6424462081,
+  "number": 392,
+  "title": "run traps with \"FileDescriptor was not closed\" when pipe creation fails (e.g. EMFILE)",
+  "user": {"login": "octocat"},
+  "labels": [{"id": 1, "name": "bug", "color": "d73a4a"}, "help wanted"],
+  "state": "open",
+  "assignees": [{"login": "octocat"}],
+  "body": "Steps to reproduce the crash.",
+  "created_at": "2026-11-16T15:21:57Z",
+  "updated_at": "2026-12-05T01:00:45Z",
+  "html_url": "https://github.com/swiftlang/swift-subprocess/issues/392",
+  "repository_url": "https://api.github.com/repos/swiftlang/swift-subprocess"
+}
