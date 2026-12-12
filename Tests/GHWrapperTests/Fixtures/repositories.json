@@ -1,0 +1,23 @@
+[
+  {
+    "id": 958255050,
+    "name": "swift-subprocess",
+    "full_name": "swiftlang/swift-subprocess",
+    "owner": {"login": "swiftlang", "type": "Organization"},
+    "private": false,
+    "html_url": "https://github.com/swiftlang/swift-subprocess",
+    "description": "Subprocess is a cross-platform package for spawning processes in Swift.",
+    "fork": false,
+    "default_branch": "main"
+  },
+  {
+    "id": 1296269,
+    "name": "notes",
+    "full_name": "octocat/notes",
+    "owner": {"login": "octocat", "type": "User"},
+    "private": true,
+    "html_url": "https://github.com/octocat/notes",
+    "description": "",
+    "fork": false
+  }
+]

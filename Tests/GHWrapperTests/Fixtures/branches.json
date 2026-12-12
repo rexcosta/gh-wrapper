@@ -1,0 +1,17 @@
+[
+  {
+    "name": "main",
+    "commit": {"sha": "ce9539d90fc02d02964a3b6b063757b12e8b7c32", "url": "https://api.github.com/repos/swiftlang/swift-subprocess/commits/ce9539d90fc02d02964a3b6b063757b12e8b7c32"},
+    "protected": true
+  },
+  {
+    "name": "release/0.1",
+    "commit": {"sha": "44be5d56aa4b26dc2003a67c0288a6a68366a87d", "url": "https://api.github.com/repos/swiftlang/swift-subprocess/commits/44be5d56aa4b26dc2003a67c0288a6a68366a87d"},
+    "protected": false
+  },
+  {
+    "name": "release/0.2",
+    "commit": {"sha": "44922dfe46380cd354ca4b0208e717a3e92b13dd", "url": "https://api.github.com/repos/swiftlang/swift-subprocess/commits/44922dfe46380cd354ca4b0208e717a3e92b13dd"},
+    "protected": false
+  }
+]
